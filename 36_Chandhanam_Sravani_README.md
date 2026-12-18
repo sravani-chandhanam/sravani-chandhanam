@@ -40,8 +40,3 @@ Final-year Computer Science & Engineering student at **Jyothishmathi Institute o
 
 ---
 
-## Quick Action Checklist (Before Dec 26)
-1. **Create Repo `sravani-chandhanam/sravani-chandhanam`** and paste this `README.md` (remove this bottom checklist section before committing).
-2. **Update `36_Chandhanam_Sravani_ATS_Resume.docx`** by filling in your exact internship dates and mAP@0.5 metrics, then replace your old PDF everywhere (removes `Python(Basics)`/`Java(Basic)` traps!).
-3. **Deploy Plankto-Vision AI live on Streamlit Community Cloud** with sample test images and pin a 60-second demo video to LinkedIn Featured.
-4. **Close your SQL gap immediately:** Complete LeetCode SQL 50 + 50 Python/Java DSA problems and commit 4x/week.
